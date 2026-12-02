@@ -1,10 +1,10 @@
 {
  "dag": {
-  "antall": 0,
-  "dato": "2026-12-01"
+  "antall": 1,
+  "dato": "2026-12-02"
  },
  "hilst": true,
- "neste_id": 8,
+ "neste_id": 9,
  "posisjoner": {},
  "sist_feilmelding": 0,
  "sist_varslet": {
@@ -13,6 +13,7 @@
   "5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8": 1794512823,
   "7Xgc5RacHtGzfhw2HukUBk5V986yBbvshr7rrCoopump": 1791759703,
   "APLPiTjBWzwfZ5U1TBeqLF9XJ7dV7XKGe7j4BZhkDray": 1793641342,
+  "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796202142,
   "ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump": 1795114803
  },
  "tg_offset": 172160293,
@@ -86,6 +87,16 @@
    "symbol": "ANTS",
    "tid": 1795114803,
    "utfall": "stopp først"
+  },
+  {
+   "id": 8,
+   "maks": 1.0,
+   "min": 1.0,
+   "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+   "pris": 0.0008961730723114515,
+   "symbol": "Pois",
+   "tid": 1796202142,
+   "utfall": "åpen"
   }
  ]
 }
