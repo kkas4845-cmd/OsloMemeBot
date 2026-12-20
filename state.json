@@ -1,10 +1,10 @@
 {
  "dag": {
-  "antall": 0,
+  "antall": 1,
   "dato": "2026-12-20"
  },
  "hilst": true,
- "neste_id": 9,
+ "neste_id": 10,
  "posisjoner": {},
  "sist_feilmelding": 0,
  "sist_varslet": {
@@ -14,6 +14,7 @@
   "7Xgc5RacHtGzfhw2HukUBk5V986yBbvshr7rrCoopump": 1791759703,
   "APLPiTjBWzwfZ5U1TBeqLF9XJ7dV7XKGe7j4BZhkDray": 1793641342,
   "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": 1796202142,
+  "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun": 1797762522,
   "ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump": 1795114803
  },
  "tg_offset": 172160293,
@@ -97,6 +98,16 @@
    "symbol": "Pois",
    "tid": 1796202142,
    "utfall": "stopp først"
+  },
+  {
+   "id": 9,
+   "maks": 1.0,
+   "min": 1.0,
+   "mint": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
+   "pris": 0.0012682648889024105,
+   "symbol": "LAMPORT",
+   "tid": 1797762522,
+   "utfall": "åpen"
   }
  ]
 }
