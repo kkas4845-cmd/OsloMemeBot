@@ -102,12 +102,12 @@
   {
    "id": 9,
    "maks": 1.0,
-   "min": 1.0,
+   "min": 0.68,
    "mint": "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
    "pris": 0.0012682648889024105,
    "symbol": "LAMPORT",
    "tid": 1797762522,
-   "utfall": "åpen"
+   "utfall": "stopp først"
   }
  ]
 }
